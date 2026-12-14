@@ -1623,6 +1623,15 @@ export default function Home() {
                         one that says the maker was not what was on offer. */}
                     <div id="ct-bottom" className="annot blk" data-lit="0.04,1">
                       <span id="ct-line">Not the maker. The made.</span>
+                      {/* Three.js Resources showcase badge — their logo asset and
+                          ?ref=badge attribution, per the listing's badge offer. */}
+                      <a className="ct-badge"
+                        href="https://threejsresources.com/showcase/puya-cole-sadler-portfolio-p26?ref=badge"
+                        target="_blank" rel="noopener noreferrer" data-cursor="OPEN">
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                        <img src="https://threejsresources.com/logo.svg" alt="" width={14} height={14} loading="lazy" />
+                        <span>Featured on Three.js Resources<span className="sr-only"> (opens in a new tab)</span></span>
+                      </a>
                       <span><span ref={clockRef}>--:--</span> &middot; 2026 &copy; version 05</span>
                     </div>
                   </div>
