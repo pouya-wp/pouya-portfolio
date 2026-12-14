@@ -1116,13 +1116,6 @@ html.is-loading,html.is-loading body{overflow:hidden}
 #ct-bottom{display:flex;justify-content:space-between;align-items:flex-end;
   flex-wrap:wrap;gap:var(--gap);
   color:var(--bone-62);padding-bottom:clamp(8px,1.5vh,16px);width:100%}
-.ct-badge{display:inline-flex;align-items:center;gap:.6em;pointer-events:auto;
-  padding:.55em .9em;border:1px dashed var(--bone-22);border-radius:2px;
-  background:rgba(10,9,8,.78);color:var(--bone-62);text-decoration:none;
-  transition:color .25s ease,border-color .25s ease}
-.ct-badge img{display:block;width:14px;height:14px}
-.ct-badge:hover,.ct-badge:focus-visible{color:var(--gold-hot);border-color:var(--gold)}
-
 /* ============================================================================
    RESPONSIVE
    ========================================================================= */

@@ -1623,14 +1623,17 @@ export default function Home() {
                         one that says the maker was not what was on offer. */}
                     <div id="ct-bottom" className="annot blk" data-lit="0.04,1">
                       <span id="ct-line">Not the maker. The made.</span>
-                      {/* Three.js Resources showcase badge — their logo asset and
-                          ?ref=badge attribution, per the listing's badge offer. */}
-                      <a className="ct-badge"
-                        href="https://threejsresources.com/showcase/puya-cole-sadler-portfolio-p26?ref=badge"
-                        target="_blank" rel="noopener noreferrer" data-cursor="OPEN">
+                      {/* Three.js Resources featured badge — official snippet from
+                          their approval email, dark colours for the colophon. */}
+                      <a href="https://threejsresources.com/showcase/puya-cole-sadler-portfolio-p26?ref=badge"
+                        target="_blank" rel="noopener noreferrer" data-cursor="OPEN"
+                        style={{ display: 'inline-flex', alignItems: 'center', gap: 10, padding: '6px 12px', backgroundColor: '#111111', border: '1px solid #2a2a2a', borderRadius: 8, textDecoration: 'none', fontFamily: 'sans-serif', boxShadow: '0 1px 2px rgba(0,0,0,0.05)', transition: 'all 0.2s ease', pointerEvents: 'auto' }}>
                         {/* eslint-disable-next-line @next/next/no-img-element */}
-                        <img src="https://threejsresources.com/logo.svg" alt="" width={14} height={14} loading="lazy" />
-                        <span>Featured on Three.js Resources<span className="sr-only"> (opens in a new tab)</span></span>
+                        <img src="https://threejsresources.com/logo.svg" alt="Three.js Resources Logo" style={{ width: 20, height: 20, objectFit: 'contain' }} />
+                        <div style={{ display: 'flex', flexDirection: 'column', lineHeight: 1.1 }}>
+                          <span style={{ color: '#ffffff', fontWeight: 400, fontSize: 10 }}>Featured on</span>
+                          <span style={{ color: '#ffffff', fontWeight: 600, fontSize: 12 }}>Three.js Resources</span>
+                        </div>
                       </a>
                       <span><span ref={clockRef}>--:--</span> &middot; 2026 &copy; version 05</span>
                     </div>
