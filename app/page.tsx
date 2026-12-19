@@ -995,6 +995,13 @@ export default function Home() {
         onCardSelect={openProject}
       />
 
+      {/* Three.js Resources featured badge — fixed side tab, official snippet. */}
+      <a href="https://threejsresources.com/showcase/puya-cole-sadler-portfolio-p26?ref=badge" target="_blank" rel="noopener noreferrer" aria-label="Featured on Three.js Resources" data-cursor="OPEN" style={{ position: 'fixed', left: 0, top: '50%', transform: 'translateY(-50%)', zIndex: 9999, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 10, width: 36, boxSizing: 'border-box', padding: '12px 0 14px', backgroundColor: '#171717', border: '1px solid #2c2c2a', borderLeft: 'none', borderRadius: '0 12px 12px 0', boxShadow: '0 6px 24px rgba(0,0,0,0.14)', textDecoration: 'none', fontFamily: "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif", lineHeight: 1 }}>
+        <svg width="16" height="18" viewBox="0 0 333 375" aria-hidden="true" style={{ display: 'block', flex: 'none' }}><path fill="#ffd36e" d="M170.466 296.144L39.1112 370.654C21.5755 380.602 -0.152712 367.836 0.000808949 347.676L1.12386 200.085L170.466 296.144ZM180.657 290.362L180.6 290.395L1.55354 188.832L179.091 84.5215L180.657 290.362ZM319.234 166.591C336.617 176.804 336.425 202.004 318.889 211.951L190.615 284.714L189.134 90.1504L319.234 166.591ZM2.44905 26.0293C2.60262 5.86952 24.5214 -6.56507 41.9041 3.6475L169.452 78.587L1.29671 177.385L2.44905 26.0293Z"/></svg>
+        <span style={{ display: 'block', width: '100%', height: 1, backgroundColor: '#2c2c2a' }} />
+        <span style={{ writingMode: 'vertical-rl', transform: 'rotate(180deg)', whiteSpace: 'nowrap', fontSize: 12, letterSpacing: '0.01em' }}><span style={{ color: '#a3a3a3', fontWeight: 500 }}>Featured on</span>{' '}<span style={{ color: '#ffd36e', fontWeight: 700 }}>Three.js Resources</span></span>
+      </a>
+
       <div id="ui" className={light ? 'is-light' : ''}>
         {/* Architectural Floating Masthead / Quick Navigation */}
         <header id="masthead" className={chrome} aria-label="Main Navigation">
@@ -1623,18 +1630,6 @@ export default function Home() {
                         one that says the maker was not what was on offer. */}
                     <div id="ct-bottom" className="annot blk" data-lit="0.04,1">
                       <span id="ct-line">Not the maker. The made.</span>
-                      {/* Three.js Resources featured badge — official snippet from
-                          their approval email, dark colours for the colophon. */}
-                      <a href="https://threejsresources.com/showcase/puya-cole-sadler-portfolio-p26?ref=badge"
-                        target="_blank" rel="noopener noreferrer" data-cursor="OPEN"
-                        style={{ display: 'inline-flex', alignItems: 'center', gap: 10, padding: '6px 12px', backgroundColor: '#111111', border: '1px solid #2a2a2a', borderRadius: 8, textDecoration: 'none', fontFamily: 'sans-serif', boxShadow: '0 1px 2px rgba(0,0,0,0.05)', transition: 'all 0.2s ease', pointerEvents: 'auto' }}>
-                        {/* eslint-disable-next-line @next/next/no-img-element */}
-                        <img src="https://threejsresources.com/logo.svg" alt="Three.js Resources Logo" style={{ width: 20, height: 20, objectFit: 'contain' }} />
-                        <div style={{ display: 'flex', flexDirection: 'column', lineHeight: 1.1 }}>
-                          <span style={{ color: '#ffffff', fontWeight: 400, fontSize: 10 }}>Featured on</span>
-                          <span style={{ color: '#ffffff', fontWeight: 600, fontSize: 12 }}>Three.js Resources</span>
-                        </div>
-                      </a>
                       <span><span ref={clockRef}>--:--</span> &middot; 2026 &copy; version 05</span>
                     </div>
                   </div>
